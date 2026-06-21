@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+.venvlab8/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+__MACOSX/
+._*
+
+# IDE
+.vscode/
+.idea/
+
+# Logs temp
+*.log
+
+# Local LLM model files can be very large
+models/pretrained/*.gguf
+models/pretrained/*.bin
+models/pretrained/*.safetensors
